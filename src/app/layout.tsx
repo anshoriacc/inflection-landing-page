@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NuqsAdapter } from "nuqs/adapters/next";
 import { Inter, Lora } from "next/font/google";
 
 import { cn } from "@/lib/utils";
@@ -29,7 +30,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={cn(inter.variable, lora.variable)}>{children}</body>
+      <body className={cn(inter.variable, lora.variable)}>
+        <NuqsAdapter>{children}</NuqsAdapter>
+      </body>
     </html>
   );
 }

@@ -1,0 +1,281 @@
+[
+  {
+    "title": "IVF—In Vitro Fertilization",
+    "description": "The most complex fertility treatment, this course will help you do it right the first time",
+    "experts": [
+      "Cornell",
+      "CCRM",
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Harvard Medical School"
+    ],
+    "views": 631000,
+    "category": "advanced",
+    "slug": "ivf-in-vitro-fertilization"
+  },
+  {
+    "title": "Fertility 101",
+    "description": "You took sex ed, but now you need to understand fertility. Data to answer your questions about natural conception and diagnosing what might be wrong.",
+    "experts": [
+      "Cornell",
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Harvard Medical School"
+    ],
+    "views": 19000,
+    "category": "introductory",
+    "slug": "fertility-101"
+  },
+  {
+    "title": "Mental Health & Fertility",
+    "description": "Breaking down every important topic relating to mental health & fertility. We cover data around anxiety, depression, and stress as they relate to fertility & fertility outcomes. Studies on relaxation techniques & SSRI antidepressants. Tools for managing relationships with your partner, family, friends, & co-workers.",
+    "experts": [
+      "Cornell",
+      "Harvard",
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Stanford Medicine"
+    ],
+    "views": 8000,
+    "category": "introductory",
+    "slug": "mental-health-fertility"
+  },
+  {
+    "title": "Lifestyle Choices from Diet to Supplements",
+    "description": "Understand how lifestyle choices affect fertility and overall health.",
+    "experts": [
+      "Harvard Medical School",
+      "CCRM",
+      "Cornell",
+      "Mayo Clinic",
+      "Yale Medicine"
+    ],
+    "views": 1100,
+    "category": "introductory",
+    "slug": "lifestyle-choices-from-diet-to-supplements"
+  },
+  {
+    "title": "Ulcer Artificial Insemination",
+    "description": "Detailed guide on artificial insemination procedures and considerations.",
+    "experts": [
+      "Cornell",
+      "Johns Hopkins",
+      "CCRM",
+      "Mayo Clinic",
+      "Harvard Medical School"
+    ],
+    "views": 800,
+    "category": "advanced",
+    "slug": "ulcer-artificial-insemination"
+  },
+  {
+    "title": "Egg Freezing",
+    "description": "Comprehensive information on the process and benefits of egg freezing.",
+    "experts": [
+      "CCRM",
+      "Mayo Clinic",
+      "Cornell",
+      "Johns Hopkins",
+      "Stanford Medicine"
+    ],
+    "views": 1300,
+    "category": "population-specific",
+    "slug": "egg-freezing"
+  },
+  {
+    "title": "Adoption",
+    "description": "Learn about the adoption process and its emotional and legal aspects.",
+    "experts": [
+      "Cornell",
+      "Harvard Medical School",
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Yale Medicine"
+    ],
+    "views": 700,
+    "category": "introductory",
+    "slug": "adoption"
+  },
+  {
+    "title": "Foster Parenting IQ",
+    "description": "Essential guide for prospective foster parents.",
+    "experts": [
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Cornell",
+      "CCRM",
+      "Stanford Medicine"
+    ],
+    "views": 600,
+    "category": "introductory",
+    "slug": "foster-parenting-iq"
+  },
+  {
+    "title": "Workplace Guide to Fertility For Colleagues",
+    "description": "How to support colleagues undergoing fertility treatments.",
+    "experts": [
+      "Cornell",
+      "CCRM",
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Harvard Medical School"
+    ],
+    "views": 500,
+    "category": "introductory",
+    "slug": "workplace-guide-to-fertility-for-colleagues"
+  },
+  {
+    "title": "Managing Fertility Treatment & Wellness",
+    "description": "Strategies for managing wellness during fertility treatments.",
+    "experts": [
+      "Johns Hopkins",
+      "Harvard Medical School",
+      "Cornell",
+      "Mayo Clinic",
+      "Stanford Medicine"
+    ],
+    "views": 900,
+    "category": "advanced",
+    "slug": "managing-fertility-treatment-wellness"
+  },
+  {
+    "title": "Fertility on a Budget",
+    "description": "Tips and strategies for managing fertility treatments on a budget.",
+    "experts": [
+      "Mayo Clinic",
+      "CCRM",
+      "Cornell",
+      "Johns Hopkins",
+      "Yale Medicine"
+    ],
+    "views": 750,
+    "category": "introductory",
+    "slug": "fertility-on-a-budget"
+  },
+  {
+    "title": "Acupuncture",
+    "description": "Explore the role of acupuncture in fertility treatments.",
+    "experts": [
+      "Cornell",
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Harvard Medical School",
+      "Stanford Medicine"
+    ],
+    "views": 850,
+    "category": "population-specific",
+    "slug": "acupuncture"
+  },
+  {
+    "title": "Low Testosterone in Men",
+    "description": "Understanding low testosterone and its impact on fertility.",
+    "experts": [
+      "Harvard Medical School",
+      "Mayo Clinic",
+      "Cornell",
+      "Johns Hopkins",
+      "Yale Medicine"
+    ],
+    "views": 1000,
+    "category": "advanced",
+    "slug": "low-testosterone-in-men"
+  },
+  {
+    "title": "Diagnosing Fertility Issues & Control Help",
+    "description": "Learn about diagnosing fertility issues and available control methods.",
+    "experts": [
+      "CCRM",
+      "Johns Hopkins",
+      "Cornell",
+      "Mayo Clinic",
+      "Harvard Medical School"
+    ],
+    "views": 1100,
+    "category": "advanced",
+    "slug": "diagnosing-fertility-issues-control-help"
+  },
+  {
+    "title": "Relationship With Your Partner",
+    "description": "Maintaining a healthy relationship during fertility treatments.",
+    "experts": [
+      "Cornell",
+      "Harvard Medical School",
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Stanford Medicine"
+    ],
+    "views": 950,
+    "category": "introductory",
+    "slug": "relationship-with-your-partner"
+  },
+  {
+    "title": "Working, Children, Alcohol Impacts On Fertility",
+    "description": "How work, children, and alcohol affect fertility.",
+    "experts": [
+      "Mayo Clinic",
+      "CCRM",
+      "Cornell",
+      "Johns Hopkins",
+      "Yale Medicine"
+    ],
+    "views": 800,
+    "category": "introductory",
+    "slug": "working-children-alcohol-impacts-on-fertility"
+  },
+  {
+    "title": "Research Subject to Support/Recurrence Management",
+    "description": "Research and management strategies for fertility support.",
+    "experts": [
+      "Johns Hopkins",
+      "Harvard Medical School",
+      "Cornell",
+      "Mayo Clinic",
+      "Stanford Medicine"
+    ],
+    "views": 700,
+    "category": "advanced",
+    "slug": "research-subject-to-support-recurrence-management"
+  },
+  {
+    "title": "Treatment Without Legions",
+    "description": "Exploring fertility treatments without surgical interventions.",
+    "experts": [
+      "Cornell",
+      "Mayo Clinic",
+      "Johns Hopkins",
+      "CCRM",
+      "Harvard Medical School"
+    ],
+    "views": 600,
+    "category": "advanced",
+    "slug": "treatment-without-legions"
+  },
+  {
+    "title": "The Prevented Adoption Process",
+    "description": "Understanding the legal and emotional aspects of prevented adoption.",
+    "experts": [
+      "CCRM",
+      "Johns Hopkins",
+      "Cornell",
+      "Mayo Clinic",
+      "Yale Medicine"
+    ],
+    "views": 500,
+    "category": "introductory",
+    "slug": "the-prevented-adoption-process"
+  },
+  {
+    "title": "Endometrial Strength by Testing",
+    "description": "Testing and improving endometrial strength for fertility.",
+    "experts": [
+      "Harvard Medical School",
+      "Cornell",
+      "Johns Hopkins",
+      "Mayo Clinic",
+      "Stanford Medicine"
+    ],
+    "views": 900,
+    "category": "advanced",
+    "slug": "endometrial-strength-by-testing"
+  }
+]
