@@ -28,10 +28,11 @@ export const CourseItem = ({ data }: Props) => {
         />
       </div>
 
-      <div className="relative flex h-full w-full flex-col">
+      <div className="relative flex h-full w-full flex-col gap-2">
         <h3 className="font-lora line-clamp-2 text-6xl leading-20 font-semibold">
           {data.title}
         </h3>
+        <p className="line-clamp-5">{data.description}</p>
       </div>
     </div>
   );

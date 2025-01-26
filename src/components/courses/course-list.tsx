@@ -24,11 +24,9 @@ export const CourseList = () => {
 
   return (
     <main className="flex flex-col gap-4 p-4 pt-0 sm:gap-6 sm:p-6 sm:pt-0">
-      <h2 className="font-medium">
-        COURSES ({courseList.length ?? 0}) {tab}
-      </h2>
+      <h2 className="font-medium">COURSES ({courseList.length ?? 0})</h2>
 
-      <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 md:grid-cols-3">
+      <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
         {courseList.map((course, index) => (
           <CourseItem key={index} data={course} />
         ))}
