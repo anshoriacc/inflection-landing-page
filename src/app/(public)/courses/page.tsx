@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { Suspense } from "react";
 
 import { Hero } from "@/components/hero";
 import { CourseList } from "@/components/courses/course-list";
@@ -8,16 +9,19 @@ export const metadata: Metadata = {
   title: "Courses",
 };
 
-export default async function CoursesPage() {
+export default function CoursesPage() {
   return (
     <div>
       <Hero
         title="Courses"
         description="Explore 30+ courses and 200+ lessons taught by experts in their field."
       />
-      <Tabs />
 
-      <CourseList />
+      <Suspense>
+        <Tabs />
+
+        <CourseList />
+      </Suspense>
     </div>
   );
 }
