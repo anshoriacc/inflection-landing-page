@@ -21,7 +21,7 @@ const links = [
 export const Footer = () => {
   return (
     <footer className="bg-primary flex flex-col gap-4 p-4 text-white sm:p-6">
-      <div className="flex items-center flex-col sm:flex-row justify-between gap-4 py-12 sm:gap-6">
+      <div className="flex flex-col items-center justify-between gap-4 py-12 sm:flex-row sm:gap-6">
         <Link href="/">
           <InflectionIcon className="w-36 fill-white" />
         </Link>
@@ -33,21 +33,24 @@ export const Footer = () => {
             src={deborahImg}
             alt="Deborah, Women Owned Founder"
             draggable={false}
-            className="size-20 sm:size-28 rounded-full border-4 border-white"
+            className="size-20 rounded-full border-4 border-white sm:size-28"
           />
         </div>
       </div>
 
       <div className="flex flex-col items-center gap-4 md:flex-row md:justify-between">
-        <div className="flex flex-col gap-4 font-medium">
-          <div className="flex flex-wrap items-center gap-4">
+        <div className="flex flex-col items-center gap-4 font-medium md:items-start">
+          <div className="flex flex-wrap items-center justify-center gap-4 md:justify-start">
             {links.slice(0, 6).map((link, index) => (
               <Link key={index} href={link.url} className="underline">
                 {link.label}
               </Link>
             ))}
           </div>
-          <div className="flex flex-wrap items-center gap-4">
+
+          <div className="bg-accent/50 h-[1] w-4/5 md:hidden" />
+
+          <div className="flex flex-wrap items-center justify-center gap-4 md:justify-start">
             {links.slice(6).map((link, index) => (
               <Link key={index} href={link.url} className="underline">
                 {link.label}
@@ -56,7 +59,9 @@ export const Footer = () => {
           </div>
         </div>
 
-        <p className="md:max-w-120 md:text-right">
+        <div className="bg-accent/50 h-[1] w-4/5 md:hidden" />
+
+        <p className="text-center md:max-w-120 md:text-right">
           Our content is for informational purpose only — it&apos;s not a
           substitute for medical advice, diagnosis, or treatment.{" "}
         </p>

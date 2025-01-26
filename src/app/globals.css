@@ -5,7 +5,8 @@
   --color-accent: #fac7a8;
   --color-background: #fcfaf5;
   --color-background-alt: #f5f1e1;
-
+  --color-red: #cf5453;
+  --color-beige: #beb28e;
   --font-lora: var(--font-lora);
   --font-inter: var(--font-inter);
 }

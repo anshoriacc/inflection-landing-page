@@ -1,9 +1,10 @@
 import { Metadata } from "next";
 import { Suspense } from "react";
 
-import { Hero } from "@/components/hero";
+import { HeroList } from "@/components/hero";
 import { CourseList } from "@/components/courses/course-list";
-import { Tabs } from "@/components/courses/tabs";
+import { LessonList } from "@/components/courses/lesson-list";
+import { ReadList } from "@/components/courses/read-list";
 
 export const metadata: Metadata = {
   title: "Courses",
@@ -11,17 +12,19 @@ export const metadata: Metadata = {
 
 export default function CoursesPage() {
   return (
-    <div>
-      <Hero
+    <main className="min-h-[calc(100dvh-60px)]">
+      <HeroList
         title="Courses"
         description="Explore 30+ courses and 200+ lessons taught by experts in their field."
       />
 
-      <Suspense>
-        <Tabs />
-
+      <Suspense fallback={"Loading..."}>
         <CourseList />
       </Suspense>
-    </div>
+
+      <LessonList />
+
+      <ReadList />
+    </main>
   );
 }

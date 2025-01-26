@@ -31,7 +31,7 @@ export const Tabs = () => {
   }, [activeTab]);
 
   return (
-    <div className="relative p-4 sm:p-6">
+    <div className="relative">
       <div className="border-background-alt flex space-x-4 border-b">
         {tabs.map(tab => (
           <button
@@ -50,7 +50,7 @@ export const Tabs = () => {
       </div>
 
       <div
-        className="bg-primary absolute bottom-4 h-0.5 transition-all duration-300 ease-in-out sm:bottom-6"
+        className="bg-primary absolute bottom-0 h-0.5 transition-all duration-300 ease-in-out"
         style={underlineStyle}
       />
     </div>
