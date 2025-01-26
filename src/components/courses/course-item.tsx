@@ -57,7 +57,7 @@ export const CourseItem = ({ data }: Props) => {
         </div>
       </Link>
 
-      <div className="bg-accent absolute top-0 left-1/2 -z-10 h-full w-[90%] -translate-x-1/2 rounded-xl sm:w-full" />
+      <div className="bg-accent absolute sm:top-0 left-1/2 -z-10 h-full w-[90%] -translate-x-1/2 rounded-xl sm:left-0 sm:w-full sm:translate-x-0" />
     </div>
   );
 };
