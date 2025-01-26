@@ -43,7 +43,7 @@ export const CourseItem = ({ data }: Props) => {
 
           <p className="line-clamp-5">{data.description}</p>
 
-          {data.experts.length && <p>{expertsText}</p>}
+          {data.experts.length > 0 && <p>{expertsText}</p>}
         </div>
 
         <div className="bg-background-alt text-beige absolute right-0 bottom-0 flex aspect-[4] items-center justify-center gap-2 rounded-tl-xl px-6 py-4">
