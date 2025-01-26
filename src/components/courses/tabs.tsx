@@ -31,8 +31,8 @@ export const Tabs = () => {
   }, [activeTab]);
 
   return (
-    <div className="relative">
-      <div className="border-background-alt flex space-x-4 border-b">
+    <div className="relative overflow-x-auto">
+      <div className="border-background-alt flex gap-1 border-b">
         {tabs.map(tab => (
           <button
             key={tab.value}
@@ -40,7 +40,7 @@ export const Tabs = () => {
               tabRefs.current[tab.value] = el;
             }}
             className={cn(
-              "cursor-pointer px-2 py-2 text-sm font-medium transition-all",
+              "text-nowrap cursor-pointer px-3 py-2 text-sm font-medium transition-all",
               activeTab !== tab.value && "hover:opacity-70",
             )}
             onClick={() => setTab(tab.value)}>

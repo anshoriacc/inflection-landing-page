@@ -9,6 +9,7 @@ import wave5 from "@/assets/wave5.svg";
 import wave6 from "@/assets/wave6.svg";
 import { EyeIcon } from "@/assets/icons/eye";
 import { TCourse } from "@/data/courses";
+import { abbreviateNumber } from "@/lib/utils";
 
 type Props = { data: TCourse };
 
@@ -24,33 +25,39 @@ export const CourseItem = ({ data }: Props) => {
       ", ",
     )}${data.experts.length > 2 ? `, +${data.experts.length - 2} more` : ""}`;
 
+  const views = abbreviateNumber(data.views);
+
   return (
-    <Link href={"courses/" + data.slug}>
-      <div className="bg-background relative mx-auto aspect-[3/4] w-[90%] overflow-hidden rounded-xl p-4 pt-[40%] sm:w-full sm:p-6 sm:pt-[40%]">
-        <div className="absolute top-4 right-0 w-[200%] select-none sm:top-6">
-          <Image
-            src={randomWave}
-            alt="wave"
-            className="w-full"
-            draggable={false}
-          />
+    <div className="relative">
+      <Link href={"courses/" + data.slug} className="group">
+        <div className="bg-background relative mx-auto aspect-[3/4] w-[90%] overflow-hidden rounded-xl p-4 pt-[33%] transition-transform duration-300 group-hover:-translate-x-1 group-hover:-translate-y-2 sm:w-full sm:p-6 sm:pt-[40%]">
+          <div className="absolute top-4 right-0 w-[200%] select-none sm:top-6">
+            <Image
+              src={randomWave}
+              alt="wave"
+              className="w-full"
+              draggable={false}
+            />
+          </div>
+
+          <div className="relative flex h-full w-full flex-col gap-4 font-medium">
+            <h3 className="font-lora line-clamp-2 text-4xl leading-12 font-semibold lg:text-6xl lg:leading-20">
+              {data.title}
+            </h3>
+
+            <p className="line-clamp-3">{data.description}</p>
+
+            {data.experts.length > 0 && <p>{expertsText}</p>}
+          </div>
+
+          <div className="bg-background-alt text-beige absolute right-0 bottom-0 flex aspect-[4] items-center justify-center gap-2 rounded-tl-xl px-6 py-4">
+            <EyeIcon className="stroke-beige size-6" />
+            <span>{views}</span>
+          </div>
         </div>
+      </Link>
 
-        <div className="relative flex h-full w-full flex-col gap-4 font-medium">
-          <h3 className="font-lora line-clamp-2 text-5xl leading-14 font-semibold lg:text-6xl lg:leading-20">
-            {data.title}
-          </h3>
-
-          <p className="line-clamp-5">{data.description}</p>
-
-          {data.experts.length > 0 && <p>{expertsText}</p>}
-        </div>
-
-        <div className="bg-background-alt text-beige absolute right-0 bottom-0 flex aspect-[4] items-center justify-center gap-2 rounded-tl-xl px-6 py-4">
-          <EyeIcon className="stroke-beige size-6" />
-          <span>{data.views / 1000}K</span>
-        </div>
-      </div>
-    </Link>
+      <div className="bg-accent absolute top-0 left-1/2 -z-10 h-full w-[90%] -translate-x-1/2 rounded-xl sm:w-full" />
+    </div>
   );
 };

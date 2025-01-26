@@ -12,8 +12,7 @@ export const LessonList = () => {
         {lessonData.map((lesson, index) => (
           <ArticleItem
             key={index}
-            title={lesson.title}
-            category={lesson.category}
+            data={lesson}
           />
         ))}
       </div>

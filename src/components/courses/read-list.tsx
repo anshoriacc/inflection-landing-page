@@ -9,11 +9,7 @@ export const ReadList = () => {
 
       <div className="grid grid-cols-1 justify-center gap-4 sm:grid-cols-2 sm:gap-6">
         {readData.map((read, index) => (
-          <ArticleItem
-            key={index}
-            title={read.title}
-            category={read.category}
-          />
+          <ArticleItem key={index} data={read} />
         ))}
       </div>
 

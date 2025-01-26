@@ -1,17 +1,23 @@
 import Link from "next/link";
+import { TLesson } from "@/data/lessons";
 
 type Props = {
-  title: string;
-  category: string;
+  data: TLesson;
 };
 
-export const ArticleItem = ({ title, category }: Props) => {
+export const ArticleItem = ({ data }: Props) => {
   return (
-    <Link
-      href="#"
-      className="bg-background-alt flex flex-col rounded-xl p-4 font-medium">
-      <span className="uppercase">{category}</span>
-      <h3 className="font-lora font-semibold line-clamp-2 text-3xl leading-10">{title}</h3>
-    </Link>
+    <div className="relative">
+      <Link
+        href="#"
+        className="bg-background-alt flex h-full flex-col rounded-xl p-4 font-medium transition-transform duration-300 hover:-translate-x-1 hover:-translate-y-2">
+        <span className="uppercase">{data.category}</span>
+        <h3 className="font-lora line-clamp-2 text-3xl leading-10 font-semibold">
+          {data.title}
+        </h3>
+      </Link>
+
+      <div className="bg-accent absolute top-0 left-0 -z-10 h-full w-full rounded-xl" />
+    </div>
   );
 };
