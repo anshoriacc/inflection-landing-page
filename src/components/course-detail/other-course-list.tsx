@@ -24,9 +24,9 @@ export const OtherCourseList = ({ currentCourse }: Props) => {
         ))}
       </div>
 
-      <Button asChild className="self-center">
-        <Link href="/courses">Explore All Courses</Link>
-      </Button>
+      <Link href="/courses" className="self-center">
+        <Button>Explore All Courses</Button>
+      </Link>
     </section>
   );
 };
