@@ -18,7 +18,7 @@ export default function PublicLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <div className="text-neutral-900 text-sm sm:text-base">
+    <div className="mx-auto max-w-390 overflow-hidden text-sm text-neutral-900 sm:text-base">
       <Header />
       {children}
       <Footer />

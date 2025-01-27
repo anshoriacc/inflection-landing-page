@@ -1,11 +1,14 @@
 import { Metadata } from "next";
 import { Suspense } from "react";
 
+import {
+  CourseList,
+  CourseListPlaceholder,
+} from "@/components/courses/course-list";
 import { HeroList } from "@/components/hero";
-import { CourseList } from "@/components/courses/course-list";
+import { TopicList } from "@/components/courses/topic-list";
 import { LessonList } from "@/components/courses/lesson-list";
 import { ReadList } from "@/components/courses/read-list";
-import { TopicList } from "@/components/courses/topic-list";
 
 export const metadata: Metadata = {
   title: "Courses",
@@ -19,7 +22,7 @@ export default function CoursesPage() {
         description="Explore 30+ courses and 200+ lessons taught by experts in their field."
       />
 
-      <Suspense fallback={"Loading..."}>
+      <Suspense fallback={<CourseListPlaceholder />}>
         <CourseList />
       </Suspense>
 

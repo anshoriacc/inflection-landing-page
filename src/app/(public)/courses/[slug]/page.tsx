@@ -1,12 +1,21 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { HeroDetail } from "@/components/hero";
+import { cn } from "@/lib/utils";
 import courseData from "@/data/courses";
+import { HeroDetail } from "@/components/hero";
+import { ExpertList } from "@/components/course-detail/expert-list";
+import { CourseAbout } from "@/components/course-detail/about";
+import { Testimony } from "@/components/course-detail/testimony";
+import { VerifiedIcon } from "@/assets/icons/verified";
+import { Syllabus } from "@/components/course-detail/syllabus";
+import { CourseList } from "@/components/course-detail/course-list";
 
 type Props = {
   params: Promise<{ slug: string }>;
 };
+
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return courseData.map(course => ({
@@ -33,8 +42,40 @@ export default async function CourseDetailPage({ params }: Props) {
   if (!course) notFound();
 
   return (
-    <main className="min-h-[calc(100dvh-60px)]">
+    <main
+      className={cn(
+        "min-h-[calc(100dvh-60px)]",
+        "[&_h2]:font-lora [&_h2]:line-clamp-1 [&_h2]:text-4xl [&_h2]:leading-12 [&_h2]:font-semibold",
+      )}>
       <HeroDetail data={course} />
+
+      {course.experts.length > 0 && <ExpertList expertList={course.experts} />}
+
+      <section className="grid grid-cols-1 gap-10 px-4 pb-20 sm:px-6 lg:grid-cols-[2fr_1fr]">
+        <section className="flex flex-col gap-20">
+          <section className="grid h-fit grid-cols-[1fr_auto] items-center gap-4 sm:gap-6">
+            <div className="flex items-center gap-2 font-medium">
+              <VerifiedIcon className="fill-green" />
+              <div>
+                <p>Full refund within 30 days, no question asked</p>
+                <p>Eligible for FSA/HSA</p>
+              </div>
+            </div>
+
+            <span className="font-lora text-4xl font-semibold">
+              ${course.price}
+            </span>
+          </section>
+
+          <Syllabus syllabus={course.syllabus} />
+        </section>
+
+        {course.experts.length > 0 && <Testimony expertList={course.experts} />}
+      </section>
+
+      <CourseAbout about={course.about} />
+
+      <CourseList currentCourse={course} />
     </main>
   );
 }

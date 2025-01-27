@@ -36,14 +36,21 @@ export const HeroDetail = ({ data }: HeroDetailProps) => {
 
   return (
     <section className="bg-background relative flex flex-col pt-12 pb-16 font-medium">
-      <Image src={randomWave} alt="wave" className="w-full" draggable={false} />
+      <Image
+        src={randomWave}
+        alt="wave"
+        priority
+        draggable={false}
+        className="w-full"
+      />
 
-      <div className="flex h-full w-full flex-col gap-4 p-4 sm:p-6">
+      <div className="flex h-full w-full flex-col gap-4 p-4 sm:px-6">
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-1">
             <PresentationIcon className="size-6 stroke-neutral-900" />
             <span>16 Lessons</span>
           </div>
+
           <div className="flex items-center gap-1">
             <ClockIcon className="size-6 stroke-neutral-900" />
             <span>3h 28m</span>
@@ -53,7 +60,7 @@ export const HeroDetail = ({ data }: HeroDetailProps) => {
         <h1 className="font-lora text-6xl font-semibold sm:text-7xl md:text-8xl">
           {data.title}
         </h1>
-        <h2>{data.description}</h2>
+        <p>{data.description}</p>
 
         <Button>Start Learning</Button>
 

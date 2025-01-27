@@ -32,6 +32,7 @@ export const Footer = () => {
           <Image
             src={deborahImg}
             alt="Deborah, Women Owned Founder"
+            priority
             draggable={false}
             className="size-20 rounded-full border-4 border-white sm:size-28"
           />

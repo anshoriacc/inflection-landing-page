@@ -10,10 +10,7 @@ export const LessonList = () => {
 
       <div className="grid grid-cols-1 justify-center gap-4 sm:grid-cols-2 sm:gap-6">
         {lessonData.map((lesson, index) => (
-          <ArticleItem
-            key={index}
-            data={lesson}
-          />
+          <ArticleItem key={index} article={lesson} />
         ))}
       </div>
     </section>
