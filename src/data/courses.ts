@@ -2,7 +2,7 @@ import expertsData, { TExpert } from "./experts";
 
 export type TSyllabus = {
   title: string;
-  duration: string;
+  duration: number;
   topics: Array<string>;
 };
 
@@ -35,7 +35,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "What is IVF?",
-        duration: "8 min",
+        duration: 480000,
         topics: [
           "Summary of The IVF Process",
           "Why do IVF? Who does it help?",
@@ -45,7 +45,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "The Steps and Decisions In The IVF Process",
-        duration: "14 min",
+        duration: 840000,
         topics: [
           "The IVF Timeline & Period",
           "Ovarian Stimulation & Monitoring",
@@ -59,7 +59,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "IVF Success Rates",
-        duration: "4 min",
+        duration: 240000,
         topics: [
           "Factors Influencing IVF Success Rates",
           "Age and IVF Success",
@@ -68,7 +68,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Ovarian Stimulation Protocols",
-        duration: "44 min",
+        duration: 2640000,
         topics: [
           "Types of Ovarian Stimulation Protocols",
           "Medications Used in Ovarian Stimulation",
@@ -78,7 +78,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Conventional Insemination or ICSI",
-        duration: "9 min",
+        duration: 540000,
         topics: [
           "Differences Between Conventional Insemination and ICSI",
           "When is ICSI Recommended?",
@@ -87,7 +87,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Growing Embryos To Cleavage or Blastocyst Stage",
-        duration: "28 min",
+        duration: 1680000,
         topics: [
           "Cleavage Stage Embryo Development",
           "Blastocyst Stage Embryo Development",
@@ -97,7 +97,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "PGT-A and PGS Genetic Screening of Embryos",
-        duration: "9 min",
+        duration: 540000,
         topics: [
           "What is PGT-A and PGS?",
           "Benefits of Genetic Screening",
@@ -106,7 +106,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Understanding Embryo Banking",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "What is Embryo Banking?",
           "Indications for Embryo Banking",
@@ -115,7 +115,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Which Embryo To Transfer?",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Criteria for Selecting Embryos",
           "Role of Embryo Grading",
@@ -124,7 +124,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Transferring Fresh or Frozen Embryos",
-        duration: "21 min",
+        duration: 1260000,
         topics: [
           "Fresh Embryo Transfer Process",
           "Frozen Embryo Transfer Process",
@@ -133,7 +133,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "How Many Embryos To Transfer At Once",
-        duration: "3 min",
+        duration: 180000,
         topics: [
           "Risks of Multiple Embryo Transfer",
           "Guidelines for Number of Embryos to Transfer",
@@ -141,7 +141,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Endometrial Receptivity Testing",
-        duration: "3 min",
+        duration: 180000,
         topics: [
           "What is Endometrial Receptivity Testing?",
           "How is it Performed?",
@@ -150,7 +150,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Importance Of The IVF Laboratory",
-        duration: "8 min",
+        duration: 480000,
         topics: [
           "Role of the IVF Lab in Success",
           "Quality Control in the IVF Lab",
@@ -159,7 +159,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Risks of IVF",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Physical Risks to the Mother",
           "Risks to the Embryo",
@@ -168,7 +168,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Costs of IVF",
-        duration: "3 min",
+        duration: 180000,
         topics: [
           "Average Cost of IVF",
           "Factors Affecting IVF Costs",
@@ -177,7 +177,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "After the Embryo Transfer",
-        duration: "19 min",
+        duration: 1140000,
         topics: [
           "Post-Transfer Care and Restrictions",
           "Early Pregnancy Symptoms",
@@ -201,7 +201,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "What is Fertility?",
           "Basic Anatomy of the Reproductive System",
@@ -210,7 +210,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "The Menstrual Cycle",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Phases of the Menstrual Cycle",
           "Hormonal Changes During the Cycle",
@@ -219,7 +219,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Ovulation and Sperm Production",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "How Ovulation Works",
           "Sperm Production and Quality",
@@ -228,7 +228,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Common Fertility Issues",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Causes of Female Infertility",
           "Causes of Male Infertility",
@@ -237,7 +237,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diagnostic Methods for Fertility",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Fertility Testing for Women",
           "Fertility Testing for Men",
@@ -246,7 +246,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Lifestyle Factors and Fertility",
-        duration: "25 min",
+        duration: 1500000,
         topics: [
           "Nutrition and Fertility",
           "Exercise and Reproductive Health",
@@ -255,7 +255,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Natural Conception Strategies",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Timing Intercourse for Conception",
           "Optimizing Fertility Naturally",
@@ -264,7 +264,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Age and Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "How Age Affects Female Fertility",
           "How Age Affects Male Fertility",
@@ -273,7 +273,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Environmental Factors and Fertility",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Toxins and Fertility",
           "Impact of Lifestyle Choices",
@@ -282,7 +282,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Aspects of Fertility",
-        duration: "14 min",
+        duration: 840000,
         topics: [
           "Coping with Fertility Challenges",
           "Impact of Stress on Fertility",
@@ -291,7 +291,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Fertility Treatments Overview",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Introduction to Fertility Treatments",
           "When to Consider Fertility Treatments",
@@ -300,7 +300,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Planning for Parenthood",
-        duration: "8 min",
+        duration: 480000,
         topics: [],
       },
     ],
@@ -320,7 +320,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Mental Health & Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Mental Health",
           "Impact on Fertility",
@@ -329,7 +329,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Anxiety and Fertility",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "How Anxiety Affects Fertility",
           "Managing Anxiety",
@@ -338,7 +338,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Depression and Fertility",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Impact of Depression on Fertility",
           "Treatment Options",
@@ -347,7 +347,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Stress Management",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Stress and Fertility",
           "Coping Strategies",
@@ -356,7 +356,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Relationships and Fertility",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Communicating with Your Partner",
           "Support from Family and Friends",
@@ -380,7 +380,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Lifestyle Choices",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Lifestyle Factors",
           "Impact on Fertility",
@@ -389,7 +389,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diet and Nutrition",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Healthy Eating for Fertility",
           "Essential Nutrients",
@@ -398,7 +398,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Exercise and Physical Activity",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Benefits of Exercise",
           "Recommended Activities",
@@ -407,7 +407,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Sleep and Fertility",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Importance of Sleep",
           "Improving Sleep Quality",
@@ -416,7 +416,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Supplements for Fertility",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Role of Supplements",
           "Common Supplements",
@@ -440,12 +440,12 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Artificial Insemination",
-        duration: "10 min",
+        duration: 600000,
         topics: ["Overview of AI", "Types of AI", "Indications for AI"],
       },
       {
         title: "The AI Process",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Initial Consultation",
           "Preparation Steps",
@@ -454,7 +454,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Success Rates and Risks",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Factors Affecting Success",
           "Potential Risks",
@@ -463,12 +463,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Aspects",
-        duration: "20 min",
+        duration: 1200000,
         topics: ["Coping with AI", "Support Systems", "Resources for Couples"],
       },
       {
         title: "Choosing a Sperm Donor",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Donor Selection Criteria",
           "Legal Considerations",
@@ -492,7 +492,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Egg Freezing",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Egg Freezing",
           "Ideal Candidates",
@@ -501,7 +501,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "The Egg Freezing Process",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Medical Procedures",
           "Preparation Steps",
@@ -510,12 +510,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Benefits and Risks",
-        duration: "12 min",
+        duration: 720000,
         topics: ["Potential Benefits", "Possible Risks", "Success Rates"],
       },
       {
         title: "Emotional and Psychological Aspects",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Coping with the Decision",
           "Support Systems",
@@ -524,7 +524,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Latest Advancements",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Technological Innovations",
           "Research Findings",
@@ -548,7 +548,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Adoption",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Adoption",
           "Types of Adoption",
@@ -557,12 +557,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "The Adoption Process",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Steps Involved", "Required Documentation", "Home Study"],
       },
       {
         title: "Emotional and Psychological Aspects",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Coping with the Process",
           "Building Relationships",
@@ -571,7 +571,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Preparing for Adoption",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Practical Tips",
           "Financial Considerations",
@@ -580,7 +580,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Post-Adoption Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Resources for Adoptive Parents",
           "Building a Support Network",
@@ -603,7 +603,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Foster Parenting",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Foster Care",
           "Roles and Responsibilities",
@@ -612,12 +612,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Becoming a Licensed Foster Parent",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Licensing Process", "Required Documentation", "Home Study"],
       },
       {
         title: "Supporting Foster Children",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Emotional and Behavioral Needs",
           "Trauma-Informed Care",
@@ -626,12 +626,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Working with Professionals",
-        duration: "20 min",
+        duration: 1200000,
         topics: ["Social Workers", "Birth Families", "Other Professionals"],
       },
       {
         title: "Challenges and Rewards",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Common Challenges",
           "Success Stories",
@@ -654,7 +654,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Workplace Fertility Support",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Fertility Treatments",
           "Impact on Work Performance",
@@ -663,7 +663,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Legal Rights and Accommodations",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Employee Rights",
           "Workplace Accommodations",
@@ -672,7 +672,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Effective Communication",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Communicating with Colleagues",
           "Offering Empathy and Understanding",
@@ -681,7 +681,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Promoting Inclusivity",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Reducing Stigma",
           "Building a Supportive Culture",
@@ -690,7 +690,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Support Systems and Resources",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Internal Support Systems",
           "External Resources",
@@ -714,7 +714,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Wellness During Fertility Treatments",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Wellness",
           "Importance of Self-Care",
@@ -723,12 +723,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Nutrition and Fertility",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Healthy Eating", "Essential Nutrients", "Meal Planning"],
       },
       {
         title: "Exercise and Physical Activity",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Benefits of Exercise",
           "Recommended Activities",
@@ -737,7 +737,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Stress Management",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Coping with Stress",
           "Relaxation Techniques",
@@ -746,7 +746,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional Well-Being",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Managing Anxiety",
           "Dealing with Disappointment",
@@ -770,12 +770,12 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Fertility on a Budget",
-        duration: "10 min",
+        duration: 600000,
         topics: ["Overview of Costs", "Financial Planning", "Budgeting Tips"],
       },
       {
         title: "Types of Fertility Treatments",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Treatment Options",
           "Associated Costs",
@@ -784,7 +784,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Financing and Insurance",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Financing Options",
           "Insurance Coverage",
@@ -793,7 +793,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Cost-Saving Measures",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Grants and Financial Assistance",
           "Reducing Treatment Costs",
@@ -802,7 +802,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Aspects",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping with Financial Stress",
           "Support Systems",
@@ -825,7 +825,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Acupuncture",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Acupuncture",
           "Principles of TCM",
@@ -834,7 +834,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Scientific Evidence",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Research Studies",
           "Hormone Regulation",
@@ -843,7 +843,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Finding a Qualified Acupuncturist",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Qualifications and Credentials",
           "Choosing the Right Practitioner",
@@ -852,7 +852,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Integrating Acupuncture into Treatment",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Combining with Other Treatments",
           "Creating a Treatment Plan",
@@ -875,7 +875,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Low Testosterone",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "What is Low Testosterone?",
           "Causes of Low T",
@@ -884,7 +884,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Impact on Fertility",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Effects on Sperm Production",
           "Overall Reproductive Health",
@@ -893,12 +893,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diagnostic Methods",
-        duration: "12 min",
+        duration: 720000,
         topics: ["Blood Tests", "Physical Examination", "Medical History"],
       },
       {
         title: "Treatment Options",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Lifestyle Changes",
           "Medications",
@@ -907,7 +907,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Support and Resources",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping Strategies",
           "Support for Partners",
@@ -931,7 +931,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Fertility Issues",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Infertility",
           "Common Causes",
@@ -940,17 +940,17 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diagnostic Tests for Women",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Ovulation Testing", "Hysterosalpingography", "Laparoscopy"],
       },
       {
         title: "Diagnostic Tests for Men",
-        duration: "12 min",
+        duration: 720000,
         topics: ["Semen Analysis", "Hormone Testing", "Genetic Testing"],
       },
       {
         title: "Treatment Options",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Medications",
           "Surgical Procedures",
@@ -959,7 +959,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping with Infertility",
           "Support Groups",
@@ -983,7 +983,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Relationship Challenges",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Common Challenges",
           "Impact on Relationships",
@@ -992,7 +992,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Effective Communication",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Active Listening",
           "Expressing Feelings",
@@ -1001,7 +1001,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional Support",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Providing Support",
           "Seeking Support",
@@ -1010,7 +1010,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Managing Stress Together",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Stress Management Techniques",
           "Relaxation Exercises",
@@ -1019,7 +1019,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Keeping Intimacy Alive",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Maintaining Physical Intimacy",
           "Emotional Intimacy",
@@ -1042,12 +1042,12 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Work and Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: ["Work-Related Stress", "Long Hours", "Environmental Toxins"],
       },
       {
         title: "Balancing Work and Family Life",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Challenges of Balancing",
           "Time Management",
@@ -1056,7 +1056,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Impact of Alcohol on Fertility",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Effects of Alcohol",
           "Safe Levels of Intake",
@@ -1065,7 +1065,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Managing Stress",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Stress Management Techniques",
           "Relaxation Exercises",
@@ -1074,7 +1074,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Practical Tips for Managing Factors",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Healthy Lifestyle Choices",
           "Work-Life Balance",
@@ -1097,7 +1097,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Fertility Research",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Recent Advancements",
           "Importance of Research",
@@ -1106,7 +1106,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Genetic Testing",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Types of Genetic Tests",
           "Benefits and Risks",
@@ -1115,7 +1115,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Personalized Medicine",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "What is Personalized Medicine?",
           "Applications in Fertility",
@@ -1124,7 +1124,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Innovative Treatment Options",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Latest Technologies",
           "Non-Invasive Treatments",
@@ -1133,7 +1133,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Ongoing Support and Monitoring",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Importance of Support",
           "Monitoring Progress",
@@ -1157,7 +1157,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Non-Surgical Treatments",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Non-Surgical Options",
           "Benefits and Risks",
@@ -1166,12 +1166,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Medications for Fertility",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Types of Medications", "How They Work", "Side Effects"],
       },
       {
         title: "Lifestyle Changes",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Diet and Nutrition",
           "Exercise and Physical Activity",
@@ -1180,7 +1180,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Assisted Reproductive Technologies (ART)",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Overview of ART",
           "Non-Invasive Techniques",
@@ -1189,7 +1189,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping with Treatment",
           "Support Systems",
@@ -1213,7 +1213,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Prevented Adoption",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Prevented Adoption",
           "Common Reasons",
@@ -1222,7 +1222,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Legal Challenges",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Understanding Legal Issues",
           "Navigating the Legal System",
@@ -1231,7 +1231,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Birth Parent Decisions",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Reasons for Reversal",
           "Communication with Birth Parents",
@@ -1240,7 +1240,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Coping with Grief and Disappointment",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Emotional Impact",
           "Support Systems",
@@ -1249,7 +1249,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Moving Forward",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Next Steps",
           "Exploring Other Options",
@@ -1272,7 +1272,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Endometrial Health",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Role of the Endometrium",
           "Importance for Fertility",
@@ -1281,17 +1281,17 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diagnostic Tests",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Ultrasound", "Biopsy", "Other Diagnostic Methods"],
       },
       {
         title: "Improving Endometrial Strength",
-        duration: "12 min",
+        duration: 720000,
         topics: ["Lifestyle Changes", "Medications", "Other Treatments"],
       },
       {
         title: "Monitoring Progress",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Regular Check-Ups",
           "Tracking Changes",
@@ -1300,7 +1300,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Support and Resources",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Emotional Support",
           "Professional Guidance",
@@ -1323,7 +1323,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Nutrition and Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Nutrition",
           "Impact on Fertility",
@@ -1332,12 +1332,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diet and Hormone Levels",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Balancing Hormones", "Foods to Include", "Foods to Avoid"],
       },
       {
         title: "Benefits of a Balanced Diet",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Nutrient-Rich Foods",
           "Meal Planning",
@@ -1346,7 +1346,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Role of Supplements",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Common Supplements",
           "Safety and Efficacy",
@@ -1355,7 +1355,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Maintaining a Healthy Weight",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Impact on Fertility",
           "Weight Management Strategies",
@@ -1378,12 +1378,12 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to PCOS",
-        duration: "10 min",
+        duration: 600000,
         topics: ["What is PCOS?", "Causes of PCOS", "Symptoms of PCOS"],
       },
       {
         title: "Impact on Fertility",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Effects on Ovulation",
           "Hormonal Imbalances",
@@ -1392,12 +1392,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diagnostic Methods",
-        duration: "12 min",
+        duration: 720000,
         topics: ["Medical History", "Physical Examination", "Blood Tests"],
       },
       {
         title: "Treatment Options",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Lifestyle Changes",
           "Medications",
@@ -1406,7 +1406,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping with PCOS",
           "Support Groups",
@@ -1429,7 +1429,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Male Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Male Fertility",
           "Factors Affecting Fertility",
@@ -1438,7 +1438,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Lifestyle Choices",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Diet and Nutrition",
           "Exercise and Physical Activity",
@@ -1447,7 +1447,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Medical Conditions",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Common Conditions",
           "Impact on Fertility",
@@ -1456,12 +1456,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diagnostic Methods",
-        duration: "20 min",
+        duration: 1200000,
         topics: ["Semen Analysis", "Hormone Testing", "Genetic Testing"],
       },
       {
         title: "Treatment Options",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Lifestyle Changes",
           "Medications",
@@ -1484,7 +1484,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Endometriosis",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "What is Endometriosis?",
           "Causes of Endometriosis",
@@ -1493,7 +1493,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Impact on Fertility",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Effects on Reproductive Health",
           "Hormonal Imbalances",
@@ -1502,17 +1502,17 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Diagnostic Methods",
-        duration: "12 min",
+        duration: 720000,
         topics: ["Medical History", "Physical Examination", "Imaging Tests"],
       },
       {
         title: "Treatment Options",
-        duration: "20 min",
+        duration: 1200000,
         topics: ["Lifestyle Changes", "Medications", "Surgical Procedures"],
       },
       {
         title: "Emotional and Psychological Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping with Endometriosis",
           "Support Groups",
@@ -1535,7 +1535,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Fertility Preservation",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Fertility Preservation",
           "Reasons for Preservation",
@@ -1544,7 +1544,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Egg Freezing",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Medical Procedures",
           "Preparation Steps",
@@ -1553,12 +1553,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Sperm Freezing",
-        duration: "12 min",
+        duration: 720000,
         topics: ["Collection Process", "Storage Methods", "Success Rates"],
       },
       {
         title: "Embryo Freezing",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Fertilization Process",
           "Freezing Techniques",
@@ -1567,7 +1567,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping with the Decision",
           "Support Systems",
@@ -1590,7 +1590,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Surrogacy",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Surrogacy",
           "Types of Surrogacy",
@@ -1599,7 +1599,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Selecting a Surrogate",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Criteria for Selection",
           "Matching Process",
@@ -1608,12 +1608,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Medical Procedures",
-        duration: "12 min",
+        duration: 720000,
         topics: ["Preparation Steps", "Embryo Transfer", "Monitoring and Care"],
       },
       {
         title: "Legal Aspects",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Contracts and Agreements",
           "Parental Rights",
@@ -1622,7 +1622,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping with the Process",
           "Support for Intended Parents",
@@ -1645,7 +1645,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Genetic Counseling",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Role of Genetic Counselors",
           "Importance in Fertility",
@@ -1654,12 +1654,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "The Genetic Counseling Process",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Risk Assessment", "Testing Options", "Interpreting Results"],
       },
       {
         title: "Impact on Fertility Decisions",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Using Genetic Information",
           "Making Informed Choices",
@@ -1668,12 +1668,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Ethical Considerations",
-        duration: "20 min",
+        duration: 1200000,
         topics: ["Coping with Results", "Ethical Dilemmas", "Support Systems"],
       },
       {
         title: "Resources and Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Finding a Genetic Counselor",
           "Support Groups",
@@ -1696,7 +1696,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Fertility and Aging",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Biological Changes with Age",
           "Impact on Reproductive Health",
@@ -1705,7 +1705,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Age-Related Fertility Decline",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Factors Contributing to Decline",
           "Differences in Men and Women",
@@ -1714,7 +1714,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Preserving Fertility",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Egg Freezing",
           "Sperm Freezing",
@@ -1723,7 +1723,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Optimizing Reproductive Outcomes",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Lifestyle Changes",
           "Medical Interventions",
@@ -1732,7 +1732,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Support",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Coping with Age-Related Challenges",
           "Support Systems",
@@ -1755,7 +1755,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Chronic Illness and Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Chronic Illnesses",
           "Impact on Reproductive Health",
@@ -1764,12 +1764,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Managing Chronic Illnesses",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Lifestyle Changes", "Medications", "Medical Interventions"],
       },
       {
         title: "Treatment Options",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Assisted Reproductive Technologies (ART)",
           "Non-Invasive Treatments",
@@ -1778,7 +1778,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional and Psychological Support",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Coping with Chronic Illness",
           "Support Systems",
@@ -1787,7 +1787,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Case Studies and Research",
-        duration: "18 min",
+        duration: 1080000,
         topics: ["Real-Life Examples", "Latest Research", "Future Directions"],
       },
     ],
@@ -1807,7 +1807,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Environmental Factors",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Environmental Toxins",
           "Impact on Reproductive Health",
@@ -1816,7 +1816,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Air Quality and Fertility",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Impact of Air Pollution",
           "Reducing Exposure",
@@ -1825,7 +1825,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Water Quality and Fertility",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Contaminants in Water",
           "Filtration Methods",
@@ -1834,7 +1834,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Chemical Exposure",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Common Chemicals",
           "Reducing Exposure",
@@ -1843,7 +1843,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Practical Tips for Reducing Exposure",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Healthy Lifestyle Choices",
           "Environmental Changes",
@@ -1867,7 +1867,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Mental Health and Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Mental Health",
           "Impact on Reproductive Health",
@@ -1876,12 +1876,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Managing Anxiety and Depression",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Therapy Options", "Medication", "Lifestyle Changes"],
       },
       {
         title: "Stress and Fertility",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Impact of Stress",
           "Stress Management Techniques",
@@ -1890,7 +1890,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Emotional Support During Fertility Treatments",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Coping with Treatments",
           "Support Systems",
@@ -1899,7 +1899,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Building Resilience",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Developing Coping Skills",
           "Maintaining a Positive Outlook",
@@ -1922,7 +1922,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Nutrition and Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Nutrition",
           "Impact on Reproductive Health",
@@ -1931,12 +1931,12 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Fertility-Boosting Foods",
-        duration: "15 min",
+        duration: 900000,
         topics: ["Foods to Include", "Foods to Avoid", "Meal Planning Tips"],
       },
       {
         title: "Supplements for Fertility",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Common Supplements",
           "Safety and Efficacy",
@@ -1945,7 +1945,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Dietary Patterns and Fertility",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Mediterranean Diet",
           "Plant-Based Diet",
@@ -1954,7 +1954,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Practical Tips for Healthy Eating",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Creating a Balanced Diet",
           "Healthy Eating Habits",
@@ -1977,7 +1977,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Exercise and Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Physical Activity",
           "Impact on Reproductive Health",
@@ -1986,7 +1986,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Types of Exercises for Fertility",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Cardiovascular Exercise",
           "Strength Training",
@@ -1995,7 +1995,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Creating a Balanced Exercise Routine",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Exercise Frequency",
           "Intensity and Duration",
@@ -2004,7 +2004,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Impact of Exercise on Hormones",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Hormone Regulation",
           "Ovulation and Sperm Quality",
@@ -2013,7 +2013,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Practical Tips for Incorporating Exercise",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Starting an Exercise Program",
           "Staying Motivated",
@@ -2037,7 +2037,7 @@ const courses: Array<TCourse> = [
     syllabus: [
       {
         title: "Introduction to Sleep and Fertility",
-        duration: "10 min",
+        duration: 600000,
         topics: [
           "Overview of Sleep",
           "Impact on Reproductive Health",
@@ -2046,7 +2046,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Impact of Sleep on Hormones",
-        duration: "15 min",
+        duration: 900000,
         topics: [
           "Hormone Regulation",
           "Ovulation and Sperm Quality",
@@ -2055,7 +2055,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Improving Sleep Quality",
-        duration: "12 min",
+        duration: 720000,
         topics: [
           "Sleep Hygiene",
           "Creating a Sleep-Friendly Environment",
@@ -2064,7 +2064,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Managing Sleep Disorders",
-        duration: "20 min",
+        duration: 1200000,
         topics: [
           "Common Sleep Disorders",
           "Impact on Fertility",
@@ -2073,7 +2073,7 @@ const courses: Array<TCourse> = [
       },
       {
         title: "Practical Tips for Better Sleep",
-        duration: "18 min",
+        duration: 1080000,
         topics: [
           "Healthy Sleep Habits",
           "Lifestyle Changes",

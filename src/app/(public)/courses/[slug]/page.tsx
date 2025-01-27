@@ -47,7 +47,7 @@ export default async function CourseDetailPage({ params }: Props) {
         "min-h-[calc(100dvh-60px)]",
         "[&_h2]:font-lora [&_h2]:line-clamp-1 [&_h2]:text-4xl [&_h2]:leading-12 [&_h2]:font-semibold",
       )}>
-      <HeroDetail data={course} />
+      <HeroDetail course={course} />
 
       {course.experts.length > 0 && <ExpertList expertList={course.experts} />}
 

@@ -19,3 +19,18 @@ export const abbreviateNumber = (num: number) => {
 
   return num.toString();
 };
+
+export const abbreviateTime = (num: number, short = false) => {
+  const hours = Math.floor(num / 3600000);
+  const minutes = Math.floor((num % 3600000) / 60000);
+
+  let result = "";
+  if (hours > 0) {
+    result += `${hours}${short ? "h" : "hr"} `;
+  }
+  if (minutes > 0) {
+    result += `${minutes}${short ? "m" : "min"}`;
+  }
+
+  return result.trim();
+};

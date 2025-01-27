@@ -42,11 +42,11 @@ export const CourseItem = ({ course }: Props) => {
           </div>
 
           <div className="relative flex h-full w-full flex-col gap-4 font-medium">
-            <h3 className="font-lora line-clamp-2 text-4xl leading-12 font-semibold lg:text-6xl lg:leading-20">
+            <h3 title={course.title} className="font-lora line-clamp-2 text-4xl leading-12 font-semibold lg:text-6xl lg:leading-20">
               {course.title}
             </h3>
 
-            <p className="line-clamp-3">{course.description}</p>
+            <p title={course.description} className="line-clamp-3">{course.description}</p>
 
             {course.experts.length > 0 && <p>{expertsText}</p>}
           </div>

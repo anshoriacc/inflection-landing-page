@@ -4,7 +4,7 @@ import { useState } from "react";
 
 import { TSyllabus } from "@/data/courses";
 import { ChevronRightIcon } from "@/assets/icons/chevron-right";
-import { cn } from "@/lib/utils";
+import { abbreviateTime, cn } from "@/lib/utils";
 
 type Props = {
   syllabus: Array<TSyllabus>;
@@ -31,7 +31,7 @@ export const Syllabus = ({ syllabus }: Props) => {
             <div
               className={cn(
                 "hover:bg-background flex items-center justify-between p-4 transition-all",
-                item.topics.length > 0 ? "cursor-pointer":"cursor-default",
+                item.topics.length > 0 ? "cursor-pointer" : "cursor-default",
               )}
               onClick={() => toggleItem(index)}>
               <div className="flex-1">
@@ -42,7 +42,9 @@ export const Syllabus = ({ syllabus }: Props) => {
               </div>
 
               <div className="flex items-center gap-4">
-                <span className="text-neutral-500">{item.duration}</span>
+                <span className="text-neutral-500">
+                  {abbreviateTime(item.duration ?? 0)}
+                </span>
 
                 {item.topics.length > 0 ? (
                   <ChevronRightIcon

@@ -12,6 +12,7 @@ import { PresentationIcon } from "@/assets/icons/presentation";
 import { ChevronRightIcon } from "@/assets/icons/chevron-right";
 import { TCourse } from "@/data/courses";
 import { Button } from "./ui/button";
+import { abbreviateTime } from "@/lib/utils";
 
 type HeroListProps = {
   title: string;
@@ -27,12 +28,19 @@ export const HeroList = ({ title, description }: HeroListProps) => {
   );
 };
 
-type HeroDetailProps = { data: TCourse };
+type HeroDetailProps = { course: TCourse };
 
 const waves = [wave1, wave2, wave3, wave4, wave5, wave6];
 
-export const HeroDetail = ({ data }: HeroDetailProps) => {
-  const randomWave = waves[data.id % waves.length];
+export const HeroDetail = ({ course }: HeroDetailProps) => {
+  const randomWave = waves[course.id % waves.length];
+
+  const totalDuration = course.syllabus.reduce(
+    (accumulator, current) => accumulator + current.duration,
+    0,
+  );
+
+  const abbreviatedDuration = abbreviateTime(totalDuration, true);
 
   return (
     <section className="bg-background relative flex flex-col pt-12 pb-16 font-medium">
@@ -46,25 +54,25 @@ export const HeroDetail = ({ data }: HeroDetailProps) => {
 
       <div className="flex h-full w-full flex-col gap-4 p-4 sm:px-6">
         <div className="flex items-center gap-4">
-          <div className="flex items-center gap-1">
+          <div title="Total lessons" className="flex items-center gap-1">
             <PresentationIcon className="size-6 stroke-neutral-900" />
-            <span>16 Lessons</span>
+            <span>{course.syllabus.length} Lessons</span>
           </div>
 
-          <div className="flex items-center gap-1">
+          <div title="Total duration" className="flex items-center gap-1">
             <ClockIcon className="size-6 stroke-neutral-900" />
-            <span>3h 28m</span>
+            <span>{abbreviatedDuration}</span>
           </div>
         </div>
 
         <h1 className="font-lora text-6xl font-semibold sm:text-7xl md:text-8xl">
-          {data.title}
+          {course.title}
         </h1>
-        <p>{data.description}</p>
+        <p>{course.description}</p>
 
         <Button>Start Learning</Button>
 
-        <Link href="#" className="group flex w-fit items-center">
+        <Link href="#price" className="group flex w-fit items-center">
           Buy this course{" "}
           <ChevronRightIcon className="size-6 stroke-neutral-900 transition-all group-hover:translate-x-1" />
         </Link>
