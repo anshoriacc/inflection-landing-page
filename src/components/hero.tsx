@@ -1,18 +1,16 @@
 import Link from "next/link";
 import Image from "next/image";
+import { ChevronRight, Clock4, Presentation } from "lucide-react";
 
+import { abbreviateTime } from "@/lib/utils";
+import { TCourse } from "@/data/courses";
 import wave1 from "@/assets/wave1.svg";
 import wave2 from "@/assets/wave2.svg";
 import wave3 from "@/assets/wave3.svg";
 import wave4 from "@/assets/wave4.svg";
 import wave5 from "@/assets/wave5.svg";
 import wave6 from "@/assets/wave6.svg";
-import { ClockIcon } from "@/assets/icons/clock";
-import { PresentationIcon } from "@/assets/icons/presentation";
-import { ChevronRightIcon } from "@/assets/icons/chevron-right";
-import { TCourse } from "@/data/courses";
 import { Button } from "./ui/button";
-import { abbreviateTime } from "@/lib/utils";
 
 type HeroListProps = {
   title: string;
@@ -49,18 +47,18 @@ export const HeroDetail = ({ course }: HeroDetailProps) => {
         alt="wave"
         priority
         draggable={false}
-        className="w-full pointer-events-none"
+        className="pointer-events-none w-full"
       />
 
       <div className="flex h-full w-full flex-col gap-4 p-4 sm:px-6">
         <div className="flex items-center gap-4">
           <div title="Total lessons" className="flex items-center gap-1">
-            <PresentationIcon className="size-6 stroke-neutral-900" />
+            <Presentation />
             <span>{course.syllabus.length} Lessons</span>
           </div>
 
           <div title="Total duration" className="flex items-center gap-1">
-            <ClockIcon className="size-6 stroke-neutral-900" />
+            <Clock4 />
             <span>{abbreviatedDuration}</span>
           </div>
         </div>
@@ -74,7 +72,7 @@ export const HeroDetail = ({ course }: HeroDetailProps) => {
 
         <Link href="#price" className="group flex w-fit items-center">
           Buy this course{" "}
-          <ChevronRightIcon className="size-6 stroke-neutral-900 transition-all group-hover:translate-x-1" />
+          <ChevronRight className="transition-all group-hover:translate-x-1" />
         </Link>
       </div>
     </section>

@@ -2,8 +2,8 @@
 
 import { useQueryState } from "nuqs";
 import { useCallback, useMemo } from "react";
+import { CircleX } from "lucide-react";
 
-import { CircleXIcon } from "@/assets/icons/circle-x";
 import courseData from "@/data/courses";
 import { CourseItem } from "./course-item";
 import { Tabs, tabs } from "./tabs";
@@ -48,18 +48,22 @@ export const CourseList = () => {
             <Button
               onClick={handleClearSearch}
               className="text-initial h-fit gap-0.5 rounded-full bg-neutral-200 px-1 text-sm hover:bg-neutral-100">
-              <CircleXIcon className="size-4 translate-y-[1px]" />
+              <CircleX className="size-4 translate-y-[1px]" />
               Clear
             </Button>
           </div>
         )}
       </div>
 
-      <div className="grid grid-cols-1 justify-center gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
-        {courseList.map((course, index) => (
-          <CourseItem key={index} course={course} />
-        ))}
-      </div>
+      {courseList.length > 0 ? (
+        <div className="grid grid-cols-1 justify-center gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+          {courseList.map((course, index) => (
+            <CourseItem key={index} course={course} />
+          ))}
+        </div>
+      ) : (
+        <div>No courses found</div>
+      )}
     </section>
   );
 };

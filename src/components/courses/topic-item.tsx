@@ -1,7 +1,8 @@
-import { EyeIcon } from "@/assets/icons/eye";
+import Link from "next/link";
+import { Eye } from "lucide-react";
+
 import { TTopic } from "@/data/topics";
 import { abbreviateNumber } from "@/lib/utils";
-import Link from "next/link";
 
 type Props = {
   data: TTopic;
@@ -21,7 +22,7 @@ export const TopicItem = ({ data }: Props) => {
         {data.name}
       </h3>
       <div className="flex items-center gap-1">
-        <EyeIcon className="size-6 stroke-neutral-900" />
+        <Eye />
         <span>{views}</span>
       </div>
     </Link>

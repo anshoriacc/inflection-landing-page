@@ -3,8 +3,8 @@
 import { useState } from "react";
 
 import { TSyllabus } from "@/data/courses";
-import { ChevronRightIcon } from "@/assets/icons/chevron-right";
 import { abbreviateTime, cn } from "@/lib/utils";
+import { ChevronRight } from "lucide-react";
 
 type Props = {
   syllabus: Array<TSyllabus>;
@@ -47,7 +47,7 @@ export const Syllabus = ({ syllabus }: Props) => {
                 </span>
 
                 {item.topics.length > 0 ? (
-                  <ChevronRightIcon
+                  <ChevronRight
                     className={cn(
                       "size-5 stroke-neutral-500 transition-transform",
                       expandedItems.includes(index) && "rotate-90 transform",

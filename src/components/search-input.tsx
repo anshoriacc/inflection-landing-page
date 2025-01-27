@@ -1,12 +1,12 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { useQueryState } from "nuqs";
 import { usePathname, useRouter } from "next/navigation";
+import { Search } from "lucide-react";
+import { useQueryState } from "nuqs";
 
-import { SearchIcon } from "@/assets/icons/search";
-import { useDebounce } from "@/hooks/use-debounce";
 import { cn } from "@/lib/utils";
+import { useDebounce } from "@/hooks/use-debounce";
 
 export const SearchInput = () => {
   const router = useRouter();
@@ -44,13 +44,14 @@ export const SearchInput = () => {
         aria-label="search"
         placeholder="Search courses"
         className={cn(
-          "peer focus:outline-background-alt h-full w-full rounded-full pr-8 focus:pl-3",
+          "peer focus:outline-background-alt h-full w-full rounded-md pr-8 transition-all focus:pl-3",
           search.length && "bg-background outline-background-alt pl-3 outline",
-          !search.length && "not-focus:cursor-pointer",
+          !search.length &&
+            "not-focus:hover:bg-background not-focus:cursor-pointer",
         )}
       />
 
-      <SearchIcon className="pointer-events-none absolute top-1 right-1 size-6 stroke-neutral-900" />
+      <Search className="pointer-events-none absolute top-1 right-1 size-6 stroke-neutral-900" />
     </div>
   );
 };

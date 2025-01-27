@@ -1,12 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
 
 import { cn } from "@/lib/utils";
 import { TExpert } from "@/data/experts";
-import { ChevronLeftIcon } from "@/assets/icons/chevron-left";
-import { ChevronRightIcon } from "@/assets/icons/chevron-right";
 import { Button } from "../ui/button";
 
 type Props = {
@@ -96,14 +95,14 @@ export const Testimony = ({ expertList }: Props) => {
             onClick={previous}
             aria-label="Previous testimony"
             className="flex size-10 justify-center rounded-full p-0">
-            <ChevronLeftIcon className="size-6 stroke-white" />
+            <ChevronLeft className="text-white" />
           </Button>
 
           <Button
             onClick={next}
             aria-label="Next testimony"
             className="flex size-10 justify-center rounded-full p-0">
-            <ChevronRightIcon className="size-6 stroke-white" />
+            <ChevronRight className="text-white" />
           </Button>
         </div>
       </div>
