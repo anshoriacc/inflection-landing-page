@@ -20,8 +20,8 @@ export const NavItem = ({ className, ...props }: Props) => {
   return (
     <Link
       className={cn(
-        "rounded-md px-2 py-1",
-        isActive && "bg-accent",
+        "rounded-md px-2 py-1 transition-all",
+        isActive && "bg-background-alt",
         !isActive && "hover:bg-background",
         className,
       )}

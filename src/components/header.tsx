@@ -41,10 +41,7 @@ export const Header = () => {
           </SheetTitle>
           <div className="flex flex-col gap-2">
             {links.map(link => (
-              <NavItem
-                key={link.url}
-                href={link.url}
-                className="hover:bg-background rounded-md p-2 transition-all">
+              <NavItem key={link.url} href={link.url}>
                 {link.label}
               </NavItem>
             ))}
