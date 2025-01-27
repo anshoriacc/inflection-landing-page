@@ -1,11 +1,14 @@
+import Link from "next/link";
+
 import courseData, { TCourse } from "@/data/courses";
 import { CourseItem } from "../courses/course-item";
+import { Button } from "../ui/button";
 
 type Props = {
   currentCourse: TCourse;
 };
 
-export const CourseList = ({ currentCourse }: Props) => {
+export const OtherCourseList = ({ currentCourse }: Props) => {
   const courseList = courseData
     .filter(course => course.slug !== currentCourse.slug)
     .sort(() => Math.random() - 0.5)
@@ -20,6 +23,10 @@ export const CourseList = ({ currentCourse }: Props) => {
           <CourseItem key={index} course={course} />
         ))}
       </div>
+
+      <Button asChild className="self-center">
+        <Link href="/courses">Explore All Courses</Link>
+      </Button>
     </section>
   );
 };

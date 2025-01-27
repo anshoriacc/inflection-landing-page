@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { Suspense } from "react";
 
 import { MenuIcon } from "@/assets/icons/menu";
-import { SearchIcon } from "@/assets/icons/search";
+import { SearchInput } from "./search-input";
+import { cn } from "@/lib/utils";
 
 const links = [
   { url: "/courses", label: "Courses" },
@@ -13,16 +15,19 @@ const links = [
 export const Header = () => {
   return (
     <header className="border-b-background-alt sticky top-0 z-100 flex h-15 items-center justify-end gap-4 border-b bg-white px-4 font-medium sm:px-6">
-      <nav className="flex gap-4">
+      <nav className="flex flex-1 items-center justify-end gap-4">
         {links.map(link => (
-          <Link key={link.url} href={link.url} className="hidden md:flex">
+          <Link
+            key={link.url}
+            href={link.url}
+            className={cn("md:flex", link.url !== "/courses" && "hidden")}>
             {link.label}
           </Link>
         ))}
 
-        <Link href="#">
-          <SearchIcon className="size-6 stroke-neutral-900" />
-        </Link>
+        <Suspense>
+          <SearchInput />
+        </Suspense>
 
         <Link href="#" className="sticky top-[18px] right-6 z-100">
           <MenuIcon className="size-6 stroke-neutral-900" />

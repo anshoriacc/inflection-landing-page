@@ -8,7 +8,7 @@ type Props = {
 
 export const ExpertList = ({ expertList }: Props) => {
   return (
-    <section className="flex flex-col gap-4 px-4 py-20 sm:gap-6 sm:px-6">
+    <section className="flex flex-col gap-4 px-4 pt-20 sm:gap-6 sm:px-6">
       <h2>Experts you&apos;ll learn from</h2>
 
       <div className="grid grid-cols-1 justify-center gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">

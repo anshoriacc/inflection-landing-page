@@ -31,7 +31,7 @@ export const CourseItem = ({ course }: Props) => {
     <div className="relative">
       <Link href={"/courses/" + course.slug} className="group">
         <div className="bg-background relative mx-auto aspect-[3/4] w-[90%] overflow-hidden rounded-xl p-4 pt-[33%] transition-transform duration-300 group-hover:-translate-x-1 group-hover:-translate-y-2 sm:w-full sm:p-6 sm:pt-[40%]">
-          <div className="absolute top-4 right-0 w-[200%] sm:top-6">
+          <div className="absolute top-4 right-0 w-[200%] sm:top-6 pointer-events-none">
             <Image
               src={randomWave}
               alt="wave"

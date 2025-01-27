@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import { NuqsAdapter } from "nuqs/adapters/next";
 import { Inter, Lora } from "next/font/google";
 
-import { cn } from "@/lib/utils";
 import "./globals.css";
+import { cn } from "@/lib/utils";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -31,7 +33,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={cn(inter.variable, lora.variable)}>
-        <NuqsAdapter>{children}</NuqsAdapter>
+        <NuqsAdapter>
+          <div className="mx-auto max-w-390 overflow-hidden text-sm text-neutral-900 sm:text-base">
+            <Header />
+            {children}
+            <Footer />
+          </div>
+        </NuqsAdapter>
       </body>
     </html>
   );

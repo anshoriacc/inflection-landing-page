@@ -49,7 +49,7 @@ export const HeroDetail = ({ course }: HeroDetailProps) => {
         alt="wave"
         priority
         draggable={false}
-        className="w-full"
+        className="w-full pointer-events-none"
       />
 
       <div className="flex h-full w-full flex-col gap-4 p-4 sm:px-6">

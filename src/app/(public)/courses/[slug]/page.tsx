@@ -9,7 +9,7 @@ import { CourseAbout } from "@/components/course-detail/about";
 import { Testimony } from "@/components/course-detail/testimony";
 import { VerifiedIcon } from "@/assets/icons/verified";
 import { Syllabus } from "@/components/course-detail/syllabus";
-import { CourseList } from "@/components/course-detail/course-list";
+import { OtherCourseList } from "@/components/course-detail/other-course-list";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -51,7 +51,7 @@ export default async function CourseDetailPage({ params }: Props) {
 
       {course.experts.length > 0 && <ExpertList expertList={course.experts} />}
 
-      <section className="grid grid-cols-1 gap-10 px-4 pb-20 sm:px-6 lg:grid-cols-[2fr_1fr]">
+      <section id="price" className="grid grid-cols-1 gap-10 px-4 py-20 sm:px-6 lg:grid-cols-[2fr_1fr]">
         <section className="flex flex-col gap-20">
           <section className="grid h-fit grid-cols-[1fr_auto] items-center gap-4 sm:gap-6">
             <div className="flex items-center gap-2 font-medium">
@@ -75,7 +75,7 @@ export default async function CourseDetailPage({ params }: Props) {
 
       <CourseAbout about={course.about} />
 
-      <CourseList currentCourse={course} />
+      <OtherCourseList currentCourse={course} />
     </main>
   );
 }
