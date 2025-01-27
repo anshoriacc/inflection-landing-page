@@ -1,4 +1,29 @@
+# Inflection, fertility-focused app that provide course for patients.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Features
+
+- Course list: provide a list of courses with filters & search.
+- Course details: provide detailed explanation about a course.
+- Responsive across devices: designed to provide an optimal viewing and interaction experience across a wide range.of devices, from desktop computers to mobile phones.
+- Interactive design: provide interactive design and feedback for better UX.
+
+## Technical Specification
+
+- [Next.js](https://nextjs.org) 15.1.6 App Router
+- [React](https://react.dev) 19.0.0
+- [TailwindCSS](https://tailwindcss.com) 4.0.0
+- [nuqs](https://nuqs.47ng.com/) 2.3.1
+
+## Project Structure
+
+- `src/app`: routing-related files.
+- `src/assets`: store assets (icons & images).
+- `src/components`: reusable components like button, nav-item, cards, etc.
+- `src/data`: store data such as courses, experts, lessons, reads, and topics.
+- `src/hooks`: hooks like use-debounce.
+- `src/lib`: store library-related file like cn for tidy-up className, and helpers.
 
 ## Getting Started
 
