@@ -1,9 +1,11 @@
-import Link from "next/link";
 import { Suspense } from "react";
 
 import { SearchInput } from "./search-input";
 import { Menu } from "lucide-react";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "./ui/sheet";
+import { NavItem } from "./nav-item";
+import { InflectionIcon } from "@/assets/icons/inflection";
+import Link from "next/link";
 
 const links = [
   { url: "/courses", label: "Courses" },
@@ -15,36 +17,40 @@ const links = [
 export const Header = () => {
   return (
     <header className="border-b-background-alt sticky top-0 flex h-15 items-center justify-end gap-4 border-b bg-white px-4 font-medium sm:px-6">
-      <nav className="flex flex-1 items-center justify-end gap-4">
+      <nav className="hidden items-center gap-4 md:flex">
         {links.map(link => (
-          <Link key={link.url} href={link.url} className="hidden md:flex">
+          <NavItem key={link.url} href={link.url}>
             {link.label}
-          </Link>
+          </NavItem>
         ))}
-
-        <Suspense>
-          <SearchInput />
-        </Suspense>
-
-        <Sheet>
-          <SheetTrigger className="hover:bg-background rounded-md p-1 transition-all md:hidden">
-            <Menu />
-          </SheetTrigger>
-          <SheetContent className="bg-white">
-            <SheetTitle>Inflection</SheetTitle>
-            <div className="flex flex-col">
-              {links.map(link => (
-                <Link
-                  key={link.url}
-                  href={link.url}
-                  className="hover:bg-background rounded-md p-2 transition-all">
-                  {link.label}
-                </Link>
-              ))}
-            </div>
-          </SheetContent>
-        </Sheet>
       </nav>
+
+      <Suspense>
+        <SearchInput />
+      </Suspense>
+
+      <Sheet>
+        <SheetTrigger className="hover:bg-background rounded-md p-1 transition-all md:hidden">
+          <Menu />
+        </SheetTrigger>
+        <SheetContent className="space-y-4 bg-white">
+          <SheetTitle>
+            <Link href="/">
+              <InflectionIcon className="fill-primary w-36" />
+            </Link>
+          </SheetTitle>
+          <div className="flex flex-col gap-2">
+            {links.map(link => (
+              <NavItem
+                key={link.url}
+                href={link.url}
+                className="hover:bg-background rounded-md p-2 transition-all">
+                {link.label}
+              </NavItem>
+            ))}
+          </div>
+        </SheetContent>
+      </Sheet>
     </header>
   );
 };

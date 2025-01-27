@@ -42,7 +42,7 @@ export const Testimony = ({ expertList }: Props) => {
 
   return (
     <section>
-      <div className="bg-background flex aspect-[3/4] w-full flex-col justify-end gap-6 rounded-xl p-6">
+      <div className="bg-background border border-background-alt flex aspect-[3/4] w-full flex-col justify-end gap-6 rounded-xl p-6">
         <div className="relative overflow-hidden">
           <div
             key={current ?? 0}

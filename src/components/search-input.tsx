@@ -51,7 +51,12 @@ export const SearchInput = () => {
         )}
       />
 
-      <Search className="pointer-events-none absolute top-1 right-1 size-6 stroke-neutral-900" />
+      <Search
+        className={cn(
+          "peer-focus:text-primary pointer-events-none absolute top-1 right-1 transition-all",
+          search.length && "text-primary",
+        )}
+      />
     </div>
   );
 };

@@ -34,7 +34,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={cn(inter.variable, lora.variable)}>
         <NuqsAdapter>
-          <div className="mx-auto max-w-390 overflow-hidden text-sm text-neutral-900 sm:text-base">
+          <div className="overflow-hidden text-sm text-neutral-900 sm:text-base">
             <Header />
             {children}
             <Footer />
